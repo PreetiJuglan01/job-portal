@@ -1,0 +1,27 @@
+.search-icon {
+  background-color: white;
+  border: 1px solid #dee2e6;
+  border-right: none;
+  color: #adb5bd;
+}
+
+.search-input {
+  border-left: none;
+}
+
+.search-icon,
+.search-input {
+  box-shadow: none !important;
+}
+
+/* search button */
+.search-btn {
+  background: linear-gradient(90deg, #4338ca, #0d6efd);
+  border: none;
+  font-weight: 500;
+  border-radius: 6px;
+}
+
+.search-btn:hover {
+  opacity: 0.9;
+}

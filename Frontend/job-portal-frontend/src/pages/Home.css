@@ -1,0 +1,197 @@
+.home-page {
+  min-height: 100vh;
+}
+.hero-section {
+  min-height: 550px;
+  display: flex;
+  align-items: center;
+  background: linear-gradient(120deg, #f0f4ff, #e9eaff, #f8f5ff);
+  padding: 80px 0;
+}
+.hero-content {
+  max-width: 750px;
+}
+.hero-tag {
+  display: inline-block;
+  background: #ffffff;
+  color: #5145cd;
+  padding: 9px 18px;
+  border-radius: 30px;
+  font-size: 14px;
+  font-weight: 600;
+  margin-bottom: 25px;
+}
+.hero-content h1 {
+  font-size: 52px;
+  font-weight: 750;
+  line-height: 1.2;
+  color: #172554;
+  margin-bottom: 22px;
+}
+.hero-content h1 span {
+  color: #5145cd;
+}
+.hero-content p {
+  color: #64748b;
+  font-size: 17px;
+  line-height: 1.8;
+  max-width: 550px;
+  margin-bottom: 30px;
+}
+.hero-btn {
+  padding: 13px 28px;
+  border-radius: 8px;
+  font-weight: 600;
+}
+.hero-search {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 10px;
+  border: 1px solid #e2e8f0;
+  background: #fff;
+  border-radius: 12px;
+  box-shadow: 0 8px 30px rgba(0, 0, 0, 0.08);
+  max-width: 750px;
+  margin-top: 30px;
+}
+.hero-search input {
+  flex: 1;
+  min-width: 0;
+  padding: 14px 16px;
+  border: 1px solid #e2e8f0;
+  border-radius: 8px;
+  outline: none;
+  background: #f8fafc;
+  font-size: 14px;
+  color: #334155;
+}
+.hero-search input:focus {
+  border-color: #5145cd;
+  background: #ffffff;
+}
+.hero-search input::placeholder {
+  color: #94a3b8;
+}
+
+.hero-search button {
+  background: #5145cd;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  padding: 14px 24px;
+  font-weight: 600;
+  cursor: pointer;
+  white-space: nowrap;
+  transition: background 0.2s ease;
+}
+.hero-search button:hover {
+  background: #4035ad;
+}
+
+.categories-section {
+  padding: 80px 0;
+  background: #ffffff;
+}
+
+.section-heading {
+  text-align: center;
+  margin-bottom: 45px;
+}
+
+.section-heading h2 {
+  font-size: 32px;
+  font-weight: 700;
+  color: #172554;
+  margin-bottom: 12px;
+}
+
+.section-heading p {
+  color: #64748b;
+  font-size: 16px;
+}
+
+.categories-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 22px;
+}
+
+.category-card {
+  padding: 28px;
+  border: 1px solid #e2e8f0;
+  border-radius: 12px;
+  background: #ffffff;
+  transition: all 0.3s ease;
+}
+
+.category-card:hover {
+  transform: translateY(-5px);
+  border-color: #5145cd;
+  box-shadow: 0 10px 25px rgba(81, 69, 205, 0.08);
+}
+
+.category-icon {
+  font-size: 30px;
+  margin-bottom: 18px;
+}
+
+.category-card h5 {
+  color: #172554;
+  font-weight: 650;
+  font-size: 17px;
+  margin-bottom: 10px;
+}
+
+.category-card p {
+  color: #64748b;
+  font-size: 14px;
+  margin-bottom: 0;
+}
+
+@media (max-width: 768px) {
+  .categories-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 500px) {
+  .categories-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 600px) {
+  .hero-search {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .hero-search input,
+  .hero-search button {
+    width: 100%;
+  }
+}
+@media (max-width: 768px) {
+  .hero-content h1 {
+    font-size: 36px;
+  }
+  .hero-section {
+    min-height: 450px;
+    padding: 60px 0;
+  }
+}
+
+/* title of the website */
+.jobportal-logo {
+  font-size: 27px;
+  font-weight: 800;
+  letter-spacing: -1px;
+  color: #4338ca !important;
+}
+
+.jobportal-logo span {
+  background: linear-gradient(90deg, #6366f1, #0d6efd);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
